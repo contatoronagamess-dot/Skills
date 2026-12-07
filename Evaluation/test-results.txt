@@ -1,0 +1,13 @@
+test_accents (test_history.HistoryTests.test_accents) ... ok
+test_formula_and_hidden (test_history.HistoryTests.test_formula_and_hidden) ... ok
+test_invalid_limit (test_history.HistoryTests.test_invalid_limit) ... ok
+test_limit_and_counts (test_history.HistoryTests.test_limit_and_counts) ... ok
+test_no_match (test_history.HistoryTests.test_no_match) ... ok
+test_read_only (test_history.HistoryTests.test_read_only) ... ok
+test_real_rows_and_blank (test_history.HistoryTests.test_real_rows_and_blank) ... ok
+test_system_priority_not_filter (test_history.HistoryTests.test_system_priority_not_filter) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.084s
+
+OK
